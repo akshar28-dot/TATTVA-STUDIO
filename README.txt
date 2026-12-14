@@ -19,7 +19,7 @@ FILES
 - index.html
 - style.css (original stylesheet plus animation-only rules appended)
 - motion.js
-- assets/ (the original eight photographs)
+- assets/ (the original nine photographs)
 
 PUBLISH
 Extract the ZIP and upload everything inside the frames-in-earth-site folder
