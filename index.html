@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TATTVA STUDIOS — nature photography by Akshar B. Chaudhari.">
+  <meta name="theme-color" content="#91b7e3">
+  <title>TATTVA STUDIOS | Akshar B. Chaudhari</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="motion-progress" aria-hidden="true"><span></span></div>
+  <header class="hero" id="home">
+    <img class="hero-image" src="assets/hero-sunset.jpg" alt="Golden sunset over the sea">
+    <div class="hero-shade"></div>
+    <nav class="topbar">
+      <a class="wordmark" href="#home">TATTVA <span>STUDIOS</span></a>
+      <a class="nav-contact" href="#contact">CONTACT ME</a>
+    </nav>
+    <div class="hero-copy">
+      <p class="eyebrow">NATURE PHOTOGRAPHY</p>
+      <h1>Akshar B.<br>Chaudhari</h1>
+      <p class="hero-subtitle">Finding stories in the quiet details of nature.</p>
+    </div>
+    <a class="scroll-cue" href="#bio" aria-label="Scroll to biography">SCROLL TO EXPLORE ↓</a>
+  </header>
+
+  <main>
+    <section class="bio section-gradient" id="bio">
+      <div class="bio-photo-wrap">
+        <img src="assets/photographer-portrait.jpg" alt="Akshar holding a camera">
+        <span class="photo-caption">BEHIND THE LENS</span>
+      </div>
+      <div class="bio-copy">
+        <p class="eyebrow dark">A LITTLE ABOUT ME</p>
+        <h2>Bio</h2>
+        <p>I am a photographer based in India. I have been in love with clicking pictures from my cousin's camera since I was in grade 4. As I grew up, my obsession grew stronger. I have over 7 years of experience in photography.</p>
+        <img class="bio-art" src="assets/visual-diary.jpg" alt="A flower photograph presented as a visual diary">
+      </div>
+    </section>
+
+    <section class="featured" id="work">
+      <div class="featured-copy">
+        <p class="eyebrow">SELECTED MOMENTS</p>
+        <h2>Featured<br>Work</h2>
+        <p>I don't treat photography as a passion. I pursue it as a part-time job which is necessary to feel alive in this hectic world.</p>
+        <a class="text-link" href="#contact">LET'S CONNECT <span>↗</span></a>
+      </div>
+      <div class="featured-gallery">
+        <img class="wide-shot" src="assets/nature-editorial.jpg" alt="Nature photography collage">
+        <img class="flower-shot" src="assets/flower-collage.jpg" alt="Collection of flower photographs">
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <img src="assets/sunset-testimonial.jpg" alt="Waves reaching a rocky shoreline at sunset">
+      <div class="quote-overlay"></div>
+      <blockquote>“Akshu's pictures are just boom! He knows how to turn a normal moment into glorious art.”</blockquote>
+      <p class="quote-credit">— PHOTOGRAPHERS AROUND ME</p>
+    </section>
+
+    <section class="award section-gradient" id="award">
+      <div class="award-main">
+        <p class="eyebrow dark">RECOGNITION</p>
+        <h2>Photography<br>Award</h2>
+        <p class="award-intro">From time to time, I submit some of my pieces to award bodies for consideration. This is one of them.</p>
+        <img src="assets/hero-sunset.jpg" alt="Sunset photograph submitted for recognition">
+        <p class="award-label">TEAM'S CHOICE AWARD BY U.S.A. BASED COMPANY</p>
+      </div>
+      <aside class="award-card">
+        <p class="eyebrow">A MOMENT TO REMEMBER</p>
+        <h3>About the Team's Choice Award</h3>
+        <p>This is a big deal! It's pretty awesome when the VIEWBUG team recognizes that you've inspired us — nothing beats the idea of knowing that your creativity is being appreciated. Thank you for sharing your photos with the VIEWBUG community!</p>
+      </aside>
+    </section>
+
+    <section class="contact" id="contact">
+      <div>
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+        <h2>Get in Touch</h2>
+        <p>Instagram: <a href="https://www.instagram.com/frames.in.earth/" target="_blank" rel="noopener">@frames.in.earth</a></p>
+        <p>Gmail: <a href="mailto:thanoksh289@gmail.com">thanoksh289@gmail.com</a></p>
+      </div>
+      <a class="email-button" href="mailto:thanoksh289@gmail.com">EMAIL ME <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-photo">
+      <img src="assets/footer-sky.jpg" alt="Evening sky and palm trees">
+      <div class="footer-brand">TATTVA STUDIOS</div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> TATTVA STUDIOS</span>
+      <span>PHOTOGRAPHY • NATURE • MOMENTS</span>
+      <a href="#home">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="motion.js" defer></script>
+</body>
+</html>
